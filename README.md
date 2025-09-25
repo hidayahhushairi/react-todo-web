@@ -10,3 +10,23 @@ Currently, two official plugins are available:
 ## Expanding the ESLint configuration
 
 If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+
+## How to Run This App Locally
+
+1. Clone this repository:
+   ```
+   git clone https://github.com/YOUR-USERNAME/YOUR-REPO.git
+   ```
+2. Navigate to the project folder:
+   ```
+   cd REACT-TODO-WEB
+   ```
+3. Install dependencies:
+   ```
+   npm install
+   ```
+4. Start the development server:
+   ```
+   npm run dev
+   ```
+5. Open your browser and go to [http://localhost:5173](http://localhost:5173)
