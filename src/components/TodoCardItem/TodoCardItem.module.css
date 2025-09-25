@@ -1,0 +1,13 @@
+.container{
+    display: flex;
+    justify-content:space-between;
+    background-color: white;
+    border-radius: 5px;
+    padding:20px;
+    min-width: 500px;
+}
+
+.actionButton{
+    display: flex;
+    gap: 10px;
+}   
